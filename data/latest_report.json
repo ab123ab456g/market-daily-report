@@ -1,9 +1,9 @@
 {
-  "generated_at_taipei": "2026-11-28T12:05:49+08:00",
+  "generated_at_taipei": "2026-11-29T11:09:43+08:00",
   "moving_average_days": 120,
   "results": [
     {
-      "run_time_taipei": "2026-11-28T12:05:48+08:00",
+      "run_time_taipei": "2026-11-29T11:09:42+08:00",
       "market_date": "2026-11-27",
       "symbol": "^GSPC",
       "name": "S&P 500",
@@ -16,7 +16,7 @@
       "cross_signal": "無穿越"
     },
     {
-      "run_time_taipei": "2026-11-28T12:05:48+08:00",
+      "run_time_taipei": "2026-11-29T11:09:42+08:00",
       "market_date": "2026-11-27",
       "symbol": "^IXIC",
       "name": "NASDAQ Composite",
@@ -29,7 +29,7 @@
       "cross_signal": "無穿越"
     },
     {
-      "run_time_taipei": "2026-11-28T12:05:49+08:00",
+      "run_time_taipei": "2026-11-29T11:09:43+08:00",
       "market_date": "2026-11-27",
       "symbol": "^TWII",
       "name": "Taiwan Weighted Index",

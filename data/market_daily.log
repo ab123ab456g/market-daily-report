@@ -1082,3 +1082,12 @@
 2026-12-17 10:40:26,052 [MainThread] INFO 準備透過 smtp.gmail.com:465 寄信到 ab123ab456g@gmail.com
 2026-12-17 10:40:27,505 [MainThread] INFO Email 寄送成功：ab123ab456g@gmail.com
 2026-12-17 10:40:27,506 [MainThread] INFO 任務完成：成功 3
+2026-12-18 09:38:46,171 [MainThread] INFO 每日市場任務開始，半年線=120 日
+2026-12-18 09:38:46,172 [market_0] INFO 下載 S&P 500 (^GSPC)，第 1 次
+2026-12-18 09:38:46,172 [market_1] INFO 下載 NASDAQ Composite (^IXIC)，第 1 次
+2026-12-18 09:38:46,174 [market_2] INFO 下載 Taiwan Weighted Index (^TWII)，第 1 次
+2026-12-18 09:38:46,221 [market_1] WARNING Crumb fetch rate-limited (HTTP 429), continuing without crumb
+2026-12-18 09:38:48,093 [MainThread] INFO 新增 3 筆資料到 /home/runner/work/market-daily-report/market-daily-report/data/market_history.csv
+2026-12-18 09:38:48,204 [MainThread] INFO 準備透過 smtp.gmail.com:465 寄信到 ab123ab456g@gmail.com
+2026-12-18 09:38:49,509 [MainThread] INFO Email 寄送成功：ab123ab456g@gmail.com
+2026-12-18 09:38:49,510 [MainThread] INFO 任務完成：成功 3

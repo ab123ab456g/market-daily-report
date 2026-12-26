@@ -1139,3 +1139,10 @@
 2026-12-25 10:43:00,145 [MainThread] INFO 準備透過 smtp.gmail.com:465 寄信到 ab123ab456g@gmail.com
 2026-12-25 10:43:01,613 [MainThread] INFO Email 寄送成功：ab123ab456g@gmail.com
 2026-12-25 10:43:01,614 [MainThread] INFO 任務完成：成功 3
+2026-12-26 10:31:19,116 [MainThread] INFO 每日市場任務開始，半年線=120 日
+2026-12-26 10:31:19,117 [market_0] INFO 下載 S&P 500 (^GSPC)，第 1 次
+2026-12-26 10:31:19,117 [market_1] INFO 下載 NASDAQ Composite (^IXIC)，第 1 次
+2026-12-26 10:31:19,119 [market_2] INFO 下載 Taiwan Weighted Index (^TWII)，第 1 次
+2026-12-26 10:31:20,727 [MainThread] INFO 沒有新的交易日資料需要寫入 CSV
+2026-12-26 10:31:20,728 [MainThread] INFO 沒有新交易資料，依設定跳過 Email
+2026-12-26 10:31:20,728 [MainThread] INFO 任務完成：成功 3

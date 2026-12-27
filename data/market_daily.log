@@ -1146,3 +1146,10 @@
 2026-12-26 10:31:20,727 [MainThread] INFO 沒有新的交易日資料需要寫入 CSV
 2026-12-26 10:31:20,728 [MainThread] INFO 沒有新交易資料，依設定跳過 Email
 2026-12-26 10:31:20,728 [MainThread] INFO 任務完成：成功 3
+2026-12-27 09:46:28,067 [MainThread] INFO 每日市場任務開始，半年線=120 日
+2026-12-27 09:46:28,068 [market_0] INFO 下載 S&P 500 (^GSPC)，第 1 次
+2026-12-27 09:46:28,068 [market_1] INFO 下載 NASDAQ Composite (^IXIC)，第 1 次
+2026-12-27 09:46:28,070 [market_2] INFO 下載 Taiwan Weighted Index (^TWII)，第 1 次
+2026-12-27 09:46:29,546 [MainThread] INFO 沒有新的交易日資料需要寫入 CSV
+2026-12-27 09:46:29,547 [MainThread] INFO 沒有新交易資料，依設定跳過 Email
+2026-12-27 09:46:29,547 [MainThread] INFO 任務完成：成功 3
